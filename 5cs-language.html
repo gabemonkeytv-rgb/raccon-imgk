@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>5CS Programming Language</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+:root {
+  --bg: #0e1024;
+  --panel: #15183a;
+  --accent: #4f7cff;
+  --text: #e8eaff;
+  --muted: #9aa0ff;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: Inter, Segoe UI, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+}
+
+header {
+  padding: 20px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #0b0d1f;
+  border-bottom: 1px solid #1f235a;
+}
+
+header h1 {
+  margin: 0;
+  color: var(--accent);
+  font-weight: 700;
+}
+
+nav a {
+  color: var(--muted);
+  margin-left: 20px;
+  text-decoration: none;
+}
+
+.hero {
+  padding: 80px 40px;
+  text-align: center;
+}
+
+.hero h2 {
+  font-size: 42px;
+}
+
+section {
+  padding: 60px 40px;
+}
+
+pre, textarea {
+  background: #0b0d1f;
+  color: #b8c0ff;
+  border: 1px solid #1f235a;
+  border-radius: 8px;
+  padding: 14px;
+  font-family: Consolas, monospace;
+}
+
+footer {
+  padding: 20px;
+  text-align: center;
+  color: var(--muted);
+  border-top: 1px solid #1f235a;
+}
+</style>
+</head>
+<body>
+
+<header>
+  <h1>5CS</h1>
+  <nav>
+    <a href="#">Docs</a>
+    <a href="#">Playground</a>
+    <a href="#">Download</a>
+  </nav>
+</header>
+
+<div class="hero">
+  <h2>The 5CS Programming Language</h2>
+  <p>A simple, experimental coding language.</p>
+</div>
+
+<section>
+  <h3>Hello World</h3>
+  <pre>say "Hello, world!"</pre>
+</section>
+
+<footer>
+  © 2026 5CS — Created by Gabe
+</footer>
+
+</body>
+</html>
